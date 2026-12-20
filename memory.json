@@ -1,0 +1,63 @@
+[
+    {
+        "timestamp": "2026-12-19T16:53:31.609227",
+        "user_prompt": "hi, i am vicade",
+        "model_reply": "Nice to meet you Vicade, how can I assist you today?",
+        "tags": [
+            "greeting",
+            "introduction",
+            "hello",
+            "assistant"
+        ]
+    },
+    {
+        "timestamp": "2026-12-19T16:54:43.837870",
+        "user_prompt": "what was the first thing i asked",
+        "model_reply": "You asked to remember our previous conversation to answer your question.",
+        "tags": [
+            "remember",
+            "previous",
+            "conversation"
+        ]
+    },
+    {
+        "timestamp": "2026-12-19T16:55:41.484431",
+        "user_prompt": "how about the last thimg i asked",
+        "model_reply": "You asked about the first thing you asked, referring to our previous interaction.",
+        "tags": [
+            "asked",
+            "previous",
+            "interaction"
+        ]
+    },
+    {
+        "timestamp": "2026-12-19T16:56:55.507820",
+        "user_prompt": "and what have we talked about so far",
+        "model_reply": "We've discussed your introduction, and you asked me to remember our previous conversation to answer your question about the first thing you asked, and then you asked about the last thing you asked. That's the extent of our conversation so far.",
+        "tags": [
+            "conversation",
+            "summary",
+            "intro"
+        ]
+    },
+    {
+        "timestamp": "2026-12-19T16:58:58.556928",
+        "user_prompt": "And what is my name ?",
+        "model_reply": "Your name is Vicade.",
+        "tags": [
+            "name",
+            "vicade",
+            "info"
+        ]
+    },
+    {
+        "timestamp": "2026-12-19T17:00:45.487818",
+        "user_prompt": "Good boy !!!\ud83d\ude2d",
+        "model_reply": "\ud83d\ude0a Thanks Vicade! I'm happy to help!",
+        "tags": [
+            "good",
+            "boy",
+            "thanks"
+        ]
+    }
+]
