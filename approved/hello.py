@@ -1,0 +1,1 @@
+print('Autogent is alive')
